@@ -49,7 +49,7 @@ Requires Ollama running locally with a chat model (e.g., `ollama pull qwen3:14b`
 
 ### Smart-meter / IoT scanning (`ism_scan.py`)
 
-Walking proof: from a basement suite in SE Calgary, a 5-minute scan caught **two unencrypted Itron SCM+ smart meters** broadcasting on 915 MHz — water and gas consumption readings transmitted in the clear, no authentication. See `captures/sample_ism_detections.jsonl` (redacted) for the packet format.
+Walking proof: from SE Calgary, a 5-minute scan caught **two unencrypted Itron SCM+ smart meters** broadcasting on 915 MHz — water and gas consumption readings transmitted in the clear, no authentication. See `captures/sample_ism_detections.jsonl` (redacted) for the packet format.
 
 ```powershell
 python ism_scan.py                     # 5-min hop across 315/433/915 MHz
